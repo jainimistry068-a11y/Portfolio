@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>About | Jaini Mistry</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+body{
+  font-family: 'Poppins', sans-serif;
+  background:#f4f6ff;
+  margin:0;
+  padding:40px;
+  color:#333;
+}
+
+.container{
+  max-width:1000px;
+  margin:auto;
+  background:#fff;
+  padding:40px;
+  border-radius:12px;
+}
+
+/* Layout */
+.about-layout{
+  display:flex;
+  align-items:flex-start;
+  gap:40px;
+}
+
+/* Floating Landscape Image */
+.floating-img{
+  width:360px;          /* Landscape width */
+  height:auto;
+  border-radius:12px;
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Floating animation */
+@keyframes float {
+  0%   { transform: translateY(0); }
+  50%  { transform: translateY(-15px); }
+  100% { transform: translateY(0); }
+}
+
+/* Content */
+.about-content{
+  flex:1;
+}
+
+h1{
+  color:#7b7bbd;
+}
+
+.section{
+  margin-top:25px;
+}
+
+ul{
+  padding-left:20px;
+}
+
+a{
+  display:inline-block;
+  margin-top:30px;
+  text-decoration:none;
+  color:#7b7bbd;
+  font-weight:600;
+}
+
+/* Responsive */
+@media(max-width:768px){
+  .about-layout{
+    flex-direction:column;
+    text-align:center;
+  }
+  .floating-img{
+    margin:auto;
+  }
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+  <div class="about-layout">
+
+    <!-- LEFT SIDE IMAGE -->
+    <img src="Hover Robot Language Mascot.jpg" 
+         alt="Robot Mascot" 
+         class="floating-img">
+
+    <!-- RIGHT SIDE CONTENT -->
+    <div class="about-content">
+      <h1>About Me</h1>
+      <h4> “My name is Jaini Mistry, I live in Borivali (mumbai)
+      I am a beginner web developer and designer with basic knowledge of
+         HTML and CSS, interested in creating simple, responsive, 
+        and user-friendly websites, and eager to learn more about 
+        web development and design.”</h4>
+
+      <div class="section">
+        <h3>🎓 Education</h3>
+        <ul>
+          <li>Bachelor in Information Technology (Pursuing)</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h3>💻 Technical Skills</h3>
+        <ul>
+          <li>HTML, CSS, JavaScript Basic</li>
+          <li>C, C++ Basics</li>
+          <li>Web Design</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h3>🎨 Hobbies</h3>
+        <ul>
+          <li>Painting & Creative Design</li>
+          <li>Exploring New Technologies</li>
+          <li>Learning Coding Concepts</li>
+        </ul>
+      </div>
+
+      <a href="index.html">← Back to Home</a>
+    </div>
+
+  </div>
+</div>
+</body>
+</html>
